@@ -1,0 +1,7 @@
+{
+  "name": "Delsu Bank",
+  "description": "A premium, ultra-modern fintech web application with glassmorphism design, advanced financial features, and real-time dashboard visualization.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
